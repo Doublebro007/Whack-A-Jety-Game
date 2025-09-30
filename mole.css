@@ -1,0 +1,72 @@
+.title-box, .score-box {
+    background-color: rgb(26, 23, 23); /* Dark background for both title and score */
+    border-radius: 10px; /* Rounded corners */
+    padding: 5px 10px; /* Padding for both title and score */
+    display: inline-block; /* Keeps the box wrapped around the text */
+    color: rgb(20, 154, 187); /* Text color for both */
+    text-align: center; /* Center text */
+}
+
+.title-box {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 36px; /* Font size for title */
+}
+
+.score-box {
+    font-family: Arial, sans-serif; /* Different font for score */
+    font-size: 30px; /* Larger font size for score */
+    padding: 10px 20px; /* Larger padding for the score box */
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* Stack the elements vertically */
+    align-items: center; /* Center them horizontally */
+    gap: 15px; /* Adjust the gap between the title and scoreboard */
+    margin-top: 20px; /* Spacing from the top */
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: url("./download.jpg");
+    background-size: fill;
+}
+
+#board {
+    width: 1080px;
+    height: 1080px;
+    /* background-color: green; */
+
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+
+    background: url("./soil.png");
+    background-size: cover;
+    border: 3px solid white;
+    border-radius: 25px;
+}
+
+#board div {
+    /* board = 540 x 540, divide into 3x3 tiles --> 180 x 180 per div */
+    width: 360px; 
+    height: 360px;
+    background-image: url("./pipe.png");
+    background-size: cover;
+    
+}
+
+#board div img {
+    /* all img tags inside tiles */
+    width: 200px;
+    height: 200px;
+
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
